@@ -1,0 +1,100 @@
+
+/* Basic Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f4ed;
+}
+
+/* Header */
+header {
+    background-color: #70452e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    background-color: #3e3028;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 18px;
+}
+
+/* Home Section */
+.home {
+    text-align: center;
+    padding: 40px;
+    background-color: #eadbc8;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    background-color: #70452e;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Books Section */
+#books {
+    text-align: center;
+    padding: 30px;
+}
+
+.book-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.book {
+    background-color: white;
+    padding: 15px;
+    width: 180px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.book img {
+    width: 150px;
+    height: 200px;
+}
+
+.book h3 {
+    color: #70452e;
+}
+
+/* About Section */
+.about {
+    background-color: #eadbc8;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Contact Section */
+.contact {
+    text-align: center;
+    padding: 30px;
+}
+
+/* Footer */
+footer {
+    background-color: #3e3028;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
